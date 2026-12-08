@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>小小的家 - 学习心得</title>
+<style>
+body{margin:0;padding:10px 0;background:#eaf3fa;font-family:"楷体","KaiTi",serif;font-size:15px;color:#333;}
+table.main{width:920px;margin:0 auto;border-collapse:collapse;background:#ffffff;border:1px solid #7aa9cc;}
+table.main td{border:1px solid #a8c8e0;padding:12px;vertical-align:top;}
+td.header{background:#4488cc;color:#ffffff;text-align:center;padding:22px;border:1px solid #4488cc;}
+td.header h1{margin:0;font-size:30px;letter-spacing:6px;font-family:"楷体","KaiTi",serif;}
+td.header p{margin:6px 0 0;font-size:14px;letter-spacing:2px;}
+td.nav{background:#d6e8f6;text-align:center;padding:10px;}
+td.nav a{margin:0 10px;color:#14496f;text-decoration:none;font-size:15px;}
+td.nav a:hover{color:#cc6600;text-decoration:underline;}
+td.side{width:170px;background:#f4fafd;font-size:14px;}
+td.side b{display:block;color:#14496f;margin-bottom:8px;border-bottom:1px dashed #a8c8e0;padding-bottom:4px;}
+td.side a{display:block;color:#336699;text-decoration:none;line-height:26px;}
+td.side a:hover{color:#cc6600;text-decoration:underline;}
+h2{font-size:20px;color:#14496f;margin:0 0 12px;border-left:6px solid #4488cc;padding-left:10px;}
+h3{font-size:16px;color:#2266aa;margin:18px 0 8px;}
+p{line-height:1.9;margin:8px 0;text-indent:2em;}
+table.inner{width:100%;border-collapse:collapse;margin:10px 0;}
+table.inner td{border:1px solid #bcd6e8;padding:10px;vertical-align:top;background:#fbfdff;text-align:center;}
+table.inner td span{display:block;color:#14496f;font-size:15px;margin-bottom:6px;}
+table.photo{width:100%;border-collapse:collapse;}
+table.photo td{border:0;padding:8px;text-align:center;background:#fbfdff;}
+table.photo img{width:200px;height:150px;border:1px solid #a8c8e0;padding:3px;background:#fff;}
+.photo-name{font-size:13px;color:#666;display:block;margin-top:6px;}
+img.ani{width:400px;border:2px solid #a8c8e0;padding:4px;background:#fff;}
+a.btn{display:inline-block;margin:12px 10px 0 0;padding:6px 18px;background:#4488cc;color:#fff;text-decoration:none;border-radius:3px;font-size:14px;}
+a.btn:hover{background:#cc6600;}
+td.footer{background:#d6e8f6;text-align:center;color:#4a6b85;font-size:13px;padding:12px;}
+a.anchor-top{color:#2266aa;margin-right:8px;}
+a{color:#2266aa;}
+</style>
+</head>
+<body>
+<table class="main">
+  <!-- 第1行：页头，合并两列 -->
+  <tr>
+    <td colspan="2" class="header">
+      <h1>小小的家</h1>
+      <p>记录学习 · 作品 · 生活</p>
+    </td>
+  </tr>
+  <!-- 第2行：导航栏，合并两列 -->
+  <tr>
+    <td colspan="2" class="nav"><a href="index.htm">首　页</a><a href="jianjie.htm">个人简介</a><a href="donghua.htm">动画作品</a><a href="xiangce.htm">我的相册</a><a href="xuexi.htm">学习心得</a><a href="mail.htm">写信给我</a></td>
+  </tr>
+  <!-- 第3行：左侧栏 + 右侧内容 -->
+  <tr>
+    <td class="side"><b>网站导航</b><a href="index.htm">首页</a><a href="jianjie.htm">个人简介</a><a href="donghua.htm">动画作品一</a><a href="donghua2.htm">动画作品二</a><a href="donghua3.htm">动画作品三</a><a href="xiangce.htm">我的相册</a><a href="xuexi.htm">学习心得</a><a href="mail.htm">写信给我</a></td>
+    <td class="content">
+<h2>学习心得</h2>
+<p>通过这次网页制作实验，我熟悉了站点目录的组织方式：把网页、图片、动画分门别类放进不同的文件夹，再用相对路径互相引用，整个站点结构清晰，打包时也不容易漏文件。</p>
+<p>表格布局是这个实验的重点。用四行两列的表格搭出页头、导航、正文、页脚，再用 colspan 合并单元格，页面结构一目了然；正文里嵌套的小表格又能快速排出并列栏目，比一行行写 div 直观得多。</p>
+<p>另外还练习了命名锚记、超链接、图片插入和 mailto 邮件链接。最深的体会是路径一定要写对，大小写、后缀、上一级目录都不能错，否则图片就成了红叉。</p>
+</td>
+  </tr>
+  <!-- 第4行：页脚，合并两列 -->
+  <tr>
+    <td colspan="2" class="footer">© 小小的家　|　本页更新日期：2026-12-08　|　制作：网页制作实验</td>
+  </tr>
+</table>
+</body>
+</html>
